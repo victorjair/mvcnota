@@ -1,0 +1,19 @@
+Formulario contacto con autorespuesta.
+Solo tienes que cambiar donde dice "tucorreo@mail.com" por el tuyo.
+
+Tambien puedes personalizar las siguientes lineas por las que quieras:
+
+$pfw_subject = "Mensaje recibido";
+$pfw_message = "Muchas Gracias $nombre, por su mensaje: $mensaje\n"
+. "Su mensaje ha sido recibido satisfactoriamente. \n"
+. "Nos pondremos en contanto contigo lo antes posible en su e-mail: $correo \n"
+. "Atte. Clan Soldados Rasos.\n"
+. "www.cod4.soldadosrasos.com";
+
+Saludos a todos.
+
+sR|RedFalcon
+
+www.cod4.soldadosrasos.com
+
+redfalcon@soldadosrasos.com

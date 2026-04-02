@@ -1,0 +1,291 @@
+html,body {
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      font-family: arial, Helvetica, sans-serif;
+      font-size: 14px;
+      background: #fff url(images/bkgd.jpg) center repeat-y;
+	  width: 1024px;
+     
+}
+
+#body-margin{
+      text-align: center;
+      background: #fff;
+      padding: 0px 11px;
+      margin: 0 auto;
+      width: 920px;     
+      voice-family: "\"}\""; 
+      voice-family:inherit;
+      width: 898px;
+}
+    
+img { border: none; }
+a { text-decoration: none; color: #000000; font-weight: bold;}
+a:hover { text-decoration: underline; color: #f22625; }
+
+/*---------- Divs ----------*/
+#header {
+      background: url("images/headerx1700.jpg") no-repeat center;
+      height: 120px; 
+	  width: 1700px;
+      margin: 0 auto;
+}
+
+#logo{
+      padding-top: 30px;
+      margin: 0 auto;
+      width: 1700px;
+}
+
+#logo a:hover {
+      text-decoration: none;
+}
+
+#logo a {
+      float: left;
+      width: 200px;
+      height: 85px;
+}
+
+#container {
+      width: 1700px;
+      overflow: hidden;
+      text-align: left;
+      font: 90% Tahoma, Helvetica, sans-serif;
+      margin: 0px auto;
+      background: #fff;
+      padding-bottom: 30px;
+}  
+* html #container {
+      overflow: visible;
+}
+
+#intro{
+      min-height: 190px;
+      margin: 10px auto;
+}
+* html #intro { height: 190px;}
+
+#intro-image{
+      float: left;
+      width: 560px;
+}
+
+#intro-text{
+      padding-top: 10px;
+      float: right;
+      width: 305px;
+      text-align: justify;
+}
+
+#content{
+      margin-top: 20px;
+      min-height: 250px;
+}
+* html #content { height: 250px;}
+
+#sidecontent{
+      float: left;
+      border: 2px solid #828282;
+      margin-right: 20px;
+      padding: 10px;
+      text-align: center;
+      width: 240px;
+      voice-family: "\"}\""; 
+      voice-family:inherit;
+      width: 210px;
+}
+html>body #sidecontent { width: 210px }  /* for opera */
+
+#sidecontent img{
+      padding: 1px;
+      border: 1px solid #828282;
+}
+
+#maincontent {
+      float: right;
+      width: 630px;
+}
+
+#mainleft {
+      float: left;
+      width: 425px;
+}
+
+#mainright {
+      float: right;
+      width: 180px;
+}
+
+#mainright a {
+      color: #000;
+}
+
+#footer {
+      width: 1700px;
+      margin: 0 auto;
+      min-height: 70px;
+      background: #0007ea url(images/gradient.gif) repeat-x;
+      border-top: 4px solid #828282;
+      font-size: 84%;
+      color: #000;
+
+}
+* html #footer {height: 100px;}
+
+#footertextleft{
+      margin-top: 10px;
+      float: left;
+      width: 510px;
+      text-align:left;
+      padding-left: 10px;  
+}
+
+#footertextright{
+      margin-top: 10px;
+      text-align: right;
+      width: 350px;
+      float: right;
+      padding-right: 10px; 
+}
+
+/*------------------------- Navigation --------------------------*/
+
+#navcontainer {
+      width: 1700px;
+      height: 38px;
+      background: #0007ea url(images/gradient.gif) repeat-x;
+      margin: 10px auto 0 auto;
+      border-bottom: 4px solid #828282;
+      display: block;
+      font-size: 140%;
+}
+* html #navcontainer { height: 43px;}
+
+#navcontainer ul {
+      position: relative;
+      float: left;
+      list-style-type: none;
+      margin: 0px;
+      padding: 0px 0px 0px 10px;
+      font-size: 65%;
+}
+
+#navcontainer li {
+      margin: 10px 3px 0px 3px;
+      float: left;
+      height: 28px;
+      background: url("images/nav.jpg") repeat-x;
+}
+
+#navcontainer a {
+      float: left;
+      display: block;
+      padding: 7px 9px 6px 9px;
+      color: #FFF;
+      text-decoration: none;
+}
+
+#navcontainer a:hover {
+      background: #828282;
+      color: #fff;
+      cursor: pointer;
+}
+/*---------- Headings ----------*/
+h1 { 
+      padding-top: 0;
+      margin-top: 0;  
+      font: 120% Arial;
+      font-weight: bold;
+      color: #007ea7;
+}
+
+.mainheading{
+      font-weight: bold;
+      font-size: 123%;      
+}
+
+/*---------- Classes ----------*/
+.heading{
+      background: #007ea7;
+      border-bottom: 4px solid #828282;
+      height: 25px;
+}
+
+.subheading-white{
+      color: #fff;
+      margin: 0px;
+      padding: 5px 0 0 10px;
+      font-size: 115%;
+      font-weight: bold;
+      
+}
+
+.p-indent{
+      padding-top: 0px;
+      padding-left: 10px;
+}
+
+
+/* VERZEBRA */
+
+#TableRpt
+{
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	/*width:1150px;*/
+	width:auto;
+	color:#000;
+	border-spacing:0;
+	margin:0;
+	padding:0;
+	text-align:center;
+/*	border:#006699 1px solid;*/
+}
+#TableRpt tbody td
+{
+	padding: 8px 15px;
+/*	border-right: 1px solid #fff;
+	border-left: 1px solid #fff;
+	border: 1px solid #fff;*/
+	color:#000033;
+	background-color:fff;
+}
+.TableRpt-odd
+{
+	background: #fff;
+}
+.TableRpt-even
+{
+	background:#DDDFDB;
+}
+
+#TableRpt thead th,
+thead td,
+tfoot th,
+tfoot td {
+	font-size: 12px;
+	font-weight: normal;
+	padding: 12px 15px;
+	border:1px solid #523A0B;
+	border-width:1px 0;
+	border-right: 1px solid #fff;
+	border-left: 1px solid #fff;
+	/*background:#99CC66;*/
+	background:#99CC66;
+	text-align:center;
+	}
+	
+.moneyF{
+text-align:right;
+width:200px;
+}
+.det{
+text-align:center;
+width:200px;
+}
+
+#TableRpt tbody tr:hover td, tbody tr:hover th {
+	background:#C7E0D9;
+	}

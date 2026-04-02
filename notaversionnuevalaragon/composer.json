@@ -1,0 +1,16 @@
+{
+    "name": "victor/notaversionnueva",
+    "autoload": {
+        "psr-4": {
+            "Victor\\Notaversionnueva\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "victor"
+        }
+    ],
+    "require": {
+        "phpoffice/phpspreadsheet": "^5.5"
+    }
+}
